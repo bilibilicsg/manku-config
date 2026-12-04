@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "enabled": false,
-  "message": "系统维护中，预计 10 分钟后恢复。",
+  "enabled": true,
+  "message": "",
   "latestVersion": "0.7.0",
   "minVersion": "0.6.0",
   "forceUpdate": false,
