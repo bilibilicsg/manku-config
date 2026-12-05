@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "enabled": false,
-  "message": "测试停服：3 分钟后自动恢复，无需任何操作。",
-  "latestVersion": "0.7.2",
+  "enabled": true,
+  "message": "",
+  "latestVersion": "0.7.4",
   "minVersion": "0.6.0",
   "forceUpdate": false,
   "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.2/manku-release-28.apk",
-  "changelog": "",
+  "changelog": "1. 更新弹窗测试\n2. 点「去更新」会打开下载页\n3. 点「稍后」关闭",
   "announcement": null,
-  "revision": 5,
-  "pauseUntil": "2026-12-05T10:06:00+08:00"
+  "revision": 6,
+  "pauseUntil": ""
 }
