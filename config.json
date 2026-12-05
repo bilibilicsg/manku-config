@@ -2,12 +2,12 @@
   "schema": 1,
   "enabled": true,
   "message": "",
-  "latestVersion": "0.7.4",
-  "minVersion": "0.7.4",
-  "forceUpdate": true,
-  "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.2/manku-release-28.apk",
-  "changelog": "这是强制更新测试：必须更新才能继续使用。",
+  "latestVersion": "0.7.3",
+  "minVersion": "0.7.2",
+  "forceUpdate": false,
+  "apkUrl": "",
+  "changelog": "",
   "announcement": null,
-  "revision": 7,
+  "revision": 8,
   "pauseUntil": ""
 }
