@@ -7,12 +7,7 @@
   "forceUpdate": false,
   "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.4/manku-0.7.4-signed.apk",
   "changelog": "公告增加强制阅读倒计时；网络异常时不再卡在启动页。",
-  "announcement": {
-    "id": "ann-10s-20261205",
-    "title": "公告测试",
-    "body": "这是一条测试公告：\n\n按钮会倒计时 10 秒，倒计时结束前点不了「知道了」；\n10 秒后关闭即可，不会重复弹出。\n\n—— 漫库",
-    "minReadSeconds": 10
-  },
-  "revision": 9,
+  "announcement": null,
+  "revision": 10,
   "pauseUntil": ""
 }
