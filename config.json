@@ -2,15 +2,12 @@
   "schema": 1,
   "enabled": true,
   "message": "",
-  "latestVersion": "0.7.3",
+  "latestVersion": "0.7.2",
   "minVersion": "0.6.0",
   "forceUpdate": false,
   "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.2/manku-release-28.apk",
-  "changelog": "这是更新弹窗测试：点「去更新」会跳到下载页。",
-  "announcement": {
-    "id": "2026-12-05-update-test",
-    "title": "更新测试",
-    "body": "看到这条说明公告也在工作。"
-  },
-  "revision": 3
+  "changelog": "",
+  "announcement": null,
+  "revision": 4,
+  "pauseUntil": ""
 }
