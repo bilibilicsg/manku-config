@@ -3,11 +3,11 @@
   "enabled": true,
   "message": "",
   "latestVersion": "0.7.4",
-  "minVersion": "0.6.0",
-  "forceUpdate": false,
+  "minVersion": "0.7.4",
+  "forceUpdate": true,
   "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.2/manku-release-28.apk",
-  "changelog": "1. 更新弹窗测试\n2. 点「去更新」会打开下载页\n3. 点「稍后」关闭",
+  "changelog": "这是强制更新测试：必须更新才能继续使用。",
   "announcement": null,
-  "revision": 6,
+  "revision": 7,
   "pauseUntil": ""
 }
