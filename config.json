@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "enabled": true,
-  "message": "",
+  "enabled": false,
+  "message": "维护测试中，5 分钟内自动恢复。",
   "latestVersion": "0.7.0",
   "minVersion": "0.6.0",
   "forceUpdate": false,
@@ -12,5 +12,5 @@
     "title": "漫库 0.7.0 已发布",
     "body": "这个版本加入了远程公告、版本更新提示和阅读历史自动清理。\n\n以后停服、发公告、推新版本都不用重新发安装包，改仓库里的 config.json 就行。"
   },
-  "revision": 1
+  "revision": 2
 }
