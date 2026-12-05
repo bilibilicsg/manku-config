@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "enabled": false,
-  "message": "维护测试中，5 分钟内自动恢复。",
-  "latestVersion": "0.7.0",
+  "enabled": true,
+  "message": "",
+  "latestVersion": "0.7.3",
   "minVersion": "0.6.0",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.0/manku-0.7.0-signed.apk",
-  "changelog": "1. 远程公告：打开 App 自动拉取最新公告\n2. 版本更新提示与强制更新\n3. 服务停服开关\n4. 阅读历史最多保留 50 部 / 90 天",
+  "apkUrl": "https://github.com/bilibilicsg/manku/releases/download/v0.7.2/manku-release-28.apk",
+  "changelog": "这是更新弹窗测试：点「去更新」会跳到下载页。",
   "announcement": {
-    "id": "2026-12-05-remote",
-    "title": "漫库 0.7.0 已发布",
-    "body": "这个版本加入了远程公告、版本更新提示和阅读历史自动清理。\n\n以后停服、发公告、推新版本都不用重新发安装包，改仓库里的 config.json 就行。"
+    "id": "2026-12-05-update-test",
+    "title": "更新测试",
+    "body": "看到这条说明公告也在工作。"
   },
-  "revision": 2
+  "revision": 3
 }
